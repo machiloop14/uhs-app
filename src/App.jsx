@@ -9,6 +9,8 @@ import Patient from "./pages/Patient";
 import Drugs from "./pages/Drugs";
 import { ToastContainer } from "react-toastify";
 
+require("dotenv").config();
+
 export const MyContext = createContext();
 
 // import { useLocation } from "react-router-dom";

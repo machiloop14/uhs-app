@@ -4,14 +4,16 @@ import { getFirestore } from "firebase/firestore";
 // TODO: Add SDKs for Firebase products that you want to use
 // https://firebase.google.com/docs/web/setup#available-libraries
 
+const myKey = process.env.MY_SECRET_KEY;
+
 // Your web app's Firebase configuration
 const firebaseConfig = {
-  apiKey: "REDACTED",
+  apiKey: myKey,
   authDomain: "uhs-project-fd434.firebaseapp.com",
   projectId: "uhs-project-fd434",
   storageBucket: "uhs-project-fd434.appspot.com",
   messagingSenderId: "291568257719",
-  appId: "1:291568257719:web:d6ece5ca2cbd573b995b32"
+  appId: "1:291568257719:web:d6ece5ca2cbd573b995b32",
 };
 
 // Initialize Firebase
